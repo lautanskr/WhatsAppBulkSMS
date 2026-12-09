@@ -1,0 +1,30 @@
+आदरणीय {recipient_name}ज्यू,{organization_nepali_line}
+{sender_info} द्वारा {event_name} अन्तर्राष्ट्रिय सम्मेलन {event_date} मा {venue} मा आयोजना हुँदैछ।
+
+सम्मेलनको मुख्य विषय (Theme): {theme}
+
+लुम्बिनी प्रदेशलाई Research and Innovation Hub का रूपमा विकास गर्ने उद्देश्यसहित यस सम्मेलनमा उद्योग, शिक्षा तथा व्यवसाय क्षेत्रको सहकार्य र सहभागिताका लागि हार्दिक आमन्त्रण गर्दछौँ।
+यहाँहरूले आर्थिक सहयोग, प्राविधिक योगदान, प्रविधि प्रदर्शनी, संयुक्त अनुसन्धान तथा दीर्घकालीन सहकार्यका विभिन्न क्षेत्रमा जोडिन सक्नुहुन्छ।
+
+सहकार्य तथा सहभागितामा आफ्नो रुचि जनाउन कृपया यो फाराम भर्नुहोला:
+🔗 {form_url}
+
+यहाँको सक्रिय सहभागिता र सहकार्यको अपेक्षा गर्दछौँ।
+{sender_info}
+
+----------------------------------------
+
+Dear {recipient_name},{organization_english_line}
+You are cordially invited to the {event_name}, organized by {sender_info}.
+
+Theme: {theme}
+Date: {event_date}
+Venue: {venue}
+
+With the objective of developing Lumbini Province as a Research and Innovation Hub, we warmly invite your collaboration and participation across sponsorship, technical contribution, technology exhibition, joint research, and long-term partnership.
+
+Please express your interest by filling out the form below:
+🔗 {form_url}
+
+We look forward to your valuable participation and collaboration.
+{sender_info}
